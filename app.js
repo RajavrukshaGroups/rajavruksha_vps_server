@@ -21,13 +21,13 @@ const app = express();
 
 const port = process.env.PORT || 4000;
 
-
 // MongoDB connection
 const cluster_url = "mongodb+srv://enquiry:mHpnVFW1fNgdla8h@cluster0.osdmv.mongodb.net/";
 mongoose
   .connect(cluster_url)
   .then(() => console.log("Database connected"))
   .catch((err) => console.log(err));
+
 
   const allowedOrigins = ["https://rajavrukshagroup.in", "https://plumeria.rajavrukshagroup.in","https://plumeriaresort.in"];
 
